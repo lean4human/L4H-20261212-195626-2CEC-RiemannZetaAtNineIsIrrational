@@ -1,3 +1,19 @@
+# Irrationality of the Riemann zeta function at nine
+
+## Original statement
+
+Is $\zeta(9)$ irrational?
+
+## Source or original work
+
+Formal Conjectures, Particular values of the Riemann zeta function, individual assertion at nine.
+
+## Definitions and assumptions
+
+$\zeta$ is the Riemann zeta function. The value is real and given by $\sum_{m=1}^\infty m^{-9}$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
