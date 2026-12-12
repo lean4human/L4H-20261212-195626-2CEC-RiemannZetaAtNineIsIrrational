@@ -1,0 +1,81 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Is $\\zeta(9)$ irrational?",
+      "id": "irrationality-at-nine",
+      "lean_fragment": "∃ x : ℝ, Irrational x ∧ riemannZeta (9 : ℂ) = (x : ℂ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$\\zeta$ is the Riemann zeta function. The value is real and given by $\\sum_{m=1}^\\infty m^{-9}$.",
+      "id": "real-value-at-nine",
+      "lean_fragment": "riemannZeta (9 : ℂ) = (x : ℂ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-5d1fe87567e9cafb40e6b9ea815156b8c17af85f",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target expresses the question using the unique real number that equals the complex zeta value at nine.",
+      "credit": "The Formal Conjectures Authors record the individual question. Wadim Zudilin proved the four value disjunction, and Aabir Fauzan’s preprint addresses the value at five.",
+      "motivation": "Several theorems guarantee irrational values among the odd arguments of the Riemann zeta function. This question asks whether the value at the fixed argument nine is irrational.",
+      "statement": "Is $\\zeta(9)$ irrational?",
+      "title": "Irrationality of the Riemann zeta function at nine"
+    },
+    "zh": {
+      "contribution": "Lean 将问题表述为与九处的复数泽塔值相等的唯一实数是否无理。",
+      "credit": "Formal Conjectures 项目的作者记录了这个单值问题。瓦季姆·祖迪林证明了四个取值中至少一个是无理数。阿比尔·福赞的预印本研究的是五处的取值。",
+      "motivation": "已有定理保证黎曼泽塔函数在若干奇整数处取无理值。本题问它在指定的九处是否取无理值。",
+      "statement": "$\\zeta(9)$ 是无理数吗？",
+      "title": "黎曼泽塔函数在九处的无理性"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-195626-2CEC-RiemannZetaAtNineIsIrrational",
+  "review_scope": {
+    "boundary_cases": "The summation begins at one. Its exponent is negative nine, so the terms are reciprocal ninth powers. The argument has real part nine and lies strictly inside the half plane of absolute convergence.",
+    "correspondence": {
+      "conclusion": "The proposition asserts the existence of an irrational real number whose image in the complex numbers equals the zeta value at nine.",
+      "correspondence": "Absolute convergence of the real series supplies a real representative for the complex value, and injectivity of the real embedding makes it unique. A proof of the target establishes the irrationality of this representative, and its negation is equivalent to rationality of that same representative.",
+      "definitions": "The imported Mathlib function riemannZeta is the Riemann zeta function on the complex numbers. The real series in both languages determines its value at nine, and Irrational means exclusion from the image of the rational numbers in the reals.",
+      "hypotheses": "The upstream assertion and frozen target are closed propositions with no external assumptions. At the fixed argument nine the real part exceeds one, so the Dirichlet series identity applies.",
+      "reviewer": "site-review-8SW9y0y2cxyWdkq9yswx0-aLcKfhGpuhng8JLX14HHo",
+      "scope": "The claim concerns one fixed argument. The classification and credit agree with the pinned open entry and the scope of the cited background results.",
+      "source_statement": "The fixed Formal Conjectures file Particular values of the Riemann zeta function states the individual assertion in irrational_nine at lines 54 through 59 of commit 9bc65daced6ad17f08f3fada894af359ce75c38b. The English and Chinese frozen questions both ask whether the zeta value at nine is irrational."
+    },
+    "dependencies": "The target imports Mathlib. The series characterization in zeta_eq_tsum_one_div_nat_add_one_cpow justifies the correspondence, and the real embedding into the complex numbers preserves the convergent series.",
+    "domains": "The zeta function takes the argument nine as a complex number. The witness is real, the rationality predicate concerns rational numbers embedded in the reals, and the equality is between complex numbers.",
+    "nonvacuity": "The convergent series supplies the real representative before any irrationality test. The proposition decides the arithmetic nature of that specific real number.",
+    "preparer": "site-publication-5d1fe87567e9cafb40e6b9ea815156b8c17af85f",
+    "reviewer": "site-review-8SW9y0y2cxyWdkq9yswx0-aLcKfhGpuhng8JLX14HHo",
+    "source_sha256": "218240c7131ddc5de10470a8466a6625e37d8c2a3225076bedaad7f8e74a50a9",
+    "target_digest": "4c542768bde4e8fccf54f883cad88de95b2ec2896e50914f2f5f67a75eec9b71"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "The Formal Conjectures Authors"
+    ],
+    "locator": "Particular values of the Riemann zeta function, irrational_nine",
+    "path": "README.md",
+    "prior_credit": "The credited project documents this individual question. Zudilin’s result concerns a disjunction across four values. Fauzan’s later result settles the value at five.",
+    "revision": "5d1fe87567e9cafb40e6b9ea815156b8c17af85f",
+    "sha256": "218240c7131ddc5de10470a8466a6625e37d8c2a3225076bedaad7f8e74a50a9"
+  },
+  "source_digest": "218240c7131ddc5de10470a8466a6625e37d8c2a3225076bedaad7f8e74a50a9",
+  "sources": {
+    "README.md": {
+      "sha256": "218240c7131ddc5de10470a8466a6625e37d8c2a3225076bedaad7f8e74a50a9"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∃ x : ℝ, Irrational x ∧ riemannZeta (9 : ℂ) = (x : ℂ)\n)\n",
+    "state": "preparing",
+    "target_digest": "4c542768bde4e8fccf54f883cad88de95b2ec2896e50914f2f5f67a75eec9b71"
+  },
+  "target_id": "proposition"
+}

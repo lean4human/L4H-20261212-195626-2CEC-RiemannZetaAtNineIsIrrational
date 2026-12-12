@@ -24,6 +24,30 @@
           "value": "该命题可独立判定九处的取值是否为有理数。"
         }
       },
+      "review": {
+        "boundary_cases": "The summation begins at one. Its exponent is negative nine, so the terms are reciprocal ninth powers. The argument has real part nine and lies strictly inside the half plane of absolute convergence.",
+        "correspondence": {
+          "conclusion": "The proposition asserts the existence of an irrational real number whose image in the complex numbers equals the zeta value at nine.",
+          "correspondence": "Absolute convergence of the real series supplies a real representative for the complex value, and injectivity of the real embedding makes it unique. A proof of the target establishes the irrationality of this representative, and its negation is equivalent to rationality of that same representative.",
+          "definitions": "The imported Mathlib function riemannZeta is the Riemann zeta function on the complex numbers. The real series in both languages determines its value at nine, and Irrational means exclusion from the image of the rational numbers in the reals.",
+          "hypotheses": "The upstream assertion and frozen target are closed propositions with no external assumptions. At the fixed argument nine the real part exceeds one, so the Dirichlet series identity applies.",
+          "reviewer": "site-review-8SW9y0y2cxyWdkq9yswx0-aLcKfhGpuhng8JLX14HHo",
+          "scope": "The claim concerns one fixed argument. The classification and credit agree with the pinned open entry and the scope of the cited background results.",
+          "source_statement": "The fixed Formal Conjectures file Particular values of the Riemann zeta function states the individual assertion in irrational_nine at lines 54 through 59 of commit 9bc65daced6ad17f08f3fada894af359ce75c38b. The English and Chinese frozen questions both ask whether the zeta value at nine is irrational."
+        },
+        "dependencies": "The target imports Mathlib. The series characterization in zeta_eq_tsum_one_div_nat_add_one_cpow justifies the correspondence, and the real embedding into the complex numbers preserves the convergent series.",
+        "domains": "The zeta function takes the argument nine as a complex number. The witness is real, the rationality predicate concerns rational numbers embedded in the reals, and the equality is between complex numbers.",
+        "evidence": {
+          "audit_sha256": "c1ff191383d5dbd49bee2e7836a22725ac3c8f4992a67adac4eae66bc45de215",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9d99262d2e10067768d06c1a7456b006cc8474220a9bb17eb2110fb7f59b5c22"
+        },
+        "nonvacuity": "The convergent series supplies the real representative before any irrationality test. The proposition decides the arithmetic nature of that specific real number.",
+        "preparer": "site-publication-5d1fe87567e9cafb40e6b9ea815156b8c17af85f",
+        "reviewer": "site-review-8SW9y0y2cxyWdkq9yswx0-aLcKfhGpuhng8JLX14HHo",
+        "source_sha256": "218240c7131ddc5de10470a8466a6625e37d8c2a3225076bedaad7f8e74a50a9",
+        "target_digest": "4c542768bde4e8fccf54f883cad88de95b2ec2896e50914f2f5f67a75eec9b71"
+      },
       "source": {
         "authors": [
           "The Formal Conjectures Authors"
@@ -34,7 +58,7 @@
         "revision": "5d1fe87567e9cafb40e6b9ea815156b8c17af85f",
         "sha256": "218240c7131ddc5de10470a8466a6625e37d8c2a3225076bedaad7f8e74a50a9"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "4c542768bde4e8fccf54f883cad88de95b2ec2896e50914f2f5f67a75eec9b71"
     }
   }
