@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The argument is exactly nine, so the convergence boundary and the pole at one are outside the target.",
+      "clause": "irrationality-at-nine",
+      "conclusion": "The target holds exactly when the unique real representative of the zeta value at nine is irrational. Its negation holds exactly when that representative is rational.",
+      "definitions": "Irrational x asserts that x is outside the image of the rationals in the reals. The cast from the reals into the complex numbers is injective.",
+      "dependencies": "The fixed target imports Mathlib for the zeta function, the irrationality predicate, and the real cast. The result at nine is the proposition to be decided.",
+      "hypotheses": "There is no assumption of irrationality at any argument. Absolute convergence at nine ensures that the complex zeta value is represented by a real number.",
+      "nonvacuity": "The equality can be satisfied by the real sum of the reciprocal ninth powers of the positive integers. The remaining condition tests the irrationality of that sum.",
+      "quantifiers": "The only bound variable is a real witness for the value at the fixed argument nine. The declaration irrational_nine has the same existential quantifier.",
+      "scope_and_credit": "The pinned Formal Conjectures entry documents this individual question. Zudilin's Theorem 3 in Section 8 of his 2004 paper asserts that at least one of the values at five, seven, nine, and eleven is irrational. Fauzan's Theorem 1.1 in the September 2026 preprint asserts irrationality at five, which already satisfies that disjunction. Apéry's theorem singles out three, and Rivoal's infinitude theorem can be satisfied at infinitely many indices distinct from nine. As statements about which indices have irrational values, all these conclusions are compatible with either truth value for the assertion at nine.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The index m begins at one, so every denominator is a nonzero ninth power. Indexing Mathlib's series by natural numbers plus one yields the same terms.",
+      "clause": "real-value-at-nine",
+      "conclusion": "The equality identifies x with the real series value because embedding real numbers into the complex numbers preserves the sum and is injective.",
+      "definitions": "At a complex argument with real part greater than one, Mathlib's zeta_eq_tsum_one_div_nat_add_one_cpow identifies riemannZeta with the sum of reciprocal complex powers. At nine this is the complex image of the real sum of reciprocal ninth powers.",
+      "dependencies": "The correspondence uses Mathlib's Dirichlet series identity in the half plane of absolute convergence and the preservation of convergent sums by the real embedding.",
+      "hypotheses": "The real part of the argument is nine, which exceeds one and ensures absolute convergence of the Dirichlet series.",
+      "nonvacuity": "The convergent real series gives an existing real witness for the equality. The injective embedding ensures that this witness is unique.",
+      "quantifiers": "The manuscript's series ranges over all positive integers. The target's equality fixes the witness to the sum of that series, using the library zeta function at nine.",
+      "scope_and_credit": "Both manuscript languages give the real series as an explanation of the value in the upstream declaration. The series identity fixes the value whose irrationality is being asked.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9d99262d2e10067768d06c1a7456b006cc8474220a9bb17eb2110fb7f59b5c22",
+  "repository": "lean4human/L4H-20261212-195626-2CEC-RiemannZetaAtNineIsIrrational",
+  "reviewer_operation": "site-review-8SW9y0y2cxyWdkq9yswx0-aLcKfhGpuhng8JLX14HHo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The docstring and statement of irrational_nine at lines 54 through 59 of FormalConjectures/Wikipedia/RiemannZetaValues.lean identify the whole individual assertion at nine. Its open classification and proof placeholder record the state of that fixed edition. Both frozen translations ask the same yes or no question and give the same convergent series for the value. The fixed target makes the source's real witness and complex coercion explicit. Since the value has a unique real representative, deciding the frozen proposition or its negation answers the full individual question.",
+  "source_digest": "218240c7131ddc5de10470a8466a6625e37d8c2a3225076bedaad7f8e74a50a9",
+  "target_id": "proposition"
+}
